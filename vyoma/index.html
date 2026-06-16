@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VYOMA Mission Control</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🛰️ VYOMA Mission Control</h1>
+
+<div class="card">
+    <h2>Satellite Status</h2>
+    <p id="satellite-state">READY</p>
+</div>
+
+<div class="card">
+    <h2>Disaster Detection</h2>
+    <p id="confidence-value">--</p>
+</div>
+
+<div class="card">
+    <h2>Location</h2>
+    <p id="alert-location">--</p>
+</div>
+
+<div class="card">
+    <h2>Bandwidth Saved</h2>
+    <p>99.999%</p>
+</div>
+
+<button id="run-scan">
+Run Scan
+</button>
+
+<canvas id="orbit-canvas"></canvas>
+
+<script src="app.js"></script>
+
+</body>
+</html>
